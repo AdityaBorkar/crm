@@ -1,5 +1,5 @@
-name: healthcare-clinic
-description: Healthcare Clinic
+name: crm
+description: Customer Relationship Management
 main: infra/index.ts
 runtime: bun
 options:
