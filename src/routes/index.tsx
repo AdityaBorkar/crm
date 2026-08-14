@@ -124,7 +124,7 @@ function LoginPage() {
           <Button
             className="mt-6 w-full"
             nativeButton={false}
-            render={<a href={apexUrl} />}
+            render={<a aria-label="Return to Global Sign-In Page" href={apexUrl} />}
             size="lg"
           >
             Return to Global Sign-In Page

@@ -55,6 +55,7 @@ function RouteComponent() {
                 key={organization.id}
                 render={
                   <a
+                    aria-label={organization.name}
                     className="group flex min-h-16 items-center justify-between rounded-lg px-4 py-3 transition-colors hover:border-cyan-edge/60 hover:bg-muted"
                     href={getOrganizationUrl(organization.slug)}
                   />

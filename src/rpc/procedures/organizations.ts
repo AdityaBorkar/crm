@@ -54,7 +54,7 @@ export const getOrganizationBySubdomain = base.handler(async ({ context }) => {
       [subdomain],
     );
 
-    const row = result.rows[0];
+    const [row] = result.rows;
     if (!row) {
       return { organization: null, subdomain };
     }
